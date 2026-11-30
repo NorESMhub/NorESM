@@ -208,91 +208,91 @@
   <!-- ScenarioMIP-->
 
   <compset>
-    <alias>N7hGhgGaxg</alias>
+    <alias>NScen7hGhgGaxg</alias>
     <lname>SCEN7H_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
   <compset>
-    <alias>N7hEsmGhgGaxg</alias>
+    <alias>NScen7hEsmGhgGaxg</alias>
     <lname>SCEN7H_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP_BGC%BPRP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
 
   <compset>
-    <alias>N7hlGhgGaxg</alias>
+    <alias>NScen7hlGhgGaxg</alias>
     <lname>SCEN7HL_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
   <compset>
-    <alias>N7hlEsmGhgGaxg</alias>
+    <alias>NScen7hlEsmGhgGaxg</alias>
     <lname>SCEN7HL_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP_BGC%BPRP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
 
   <compset>
-    <alias>N7lGhgGaxg</alias>
+    <alias>NScen7lGhgGaxg</alias>
     <lname>SCEN7L_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
   <compset>
-    <alias>N7lEsmGhgGaxg</alias>
+    <alias>NScen7lEsmGhgGaxg</alias>
     <lname>SCEN7L_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP_BGC%BPRP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
 
   <compset>
-    <alias>N7lnGhgGaxg</alias>
+    <alias>NScen7lnGhgGaxg</alias>
     <lname>SCEN7LN_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
   <compset>
-    <alias>N7lnEsmGhgGaxg</alias>
+    <alias>NScen7lnEsmGhgGaxg</alias>
     <lname>SCEN7LN_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP_BGC%BPRP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
 
   <compset>
-    <alias>N7mGhgGaxg</alias>
+    <alias>NScen7mGhgGaxg</alias>
     <lname>SCEN7M_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
   <compset>
-    <alias>N7mEsmGhgGaxg</alias>
+    <alias>NScen7mEsmGhgGaxg</alias>
     <lname>SCEN7M_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP_BGC%BPRP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
 
   <compset>
-    <alias>N7mlGhgGaxg</alias>
+    <alias>NScen7mlGhgGaxg</alias>
     <lname>SCEN7ML_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
   <compset>
-    <alias>N7mlEsmGhgGaxg</alias>
+    <alias>NScen7mlEsmGhgGaxg</alias>
     <lname>SCEN7ML_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP_BGC%BPRP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
 
   <compset>
-    <alias>N7vlGhgGaxg</alias>
+    <alias>NScen7vlGhgGaxg</alias>
     <lname>SCEN7VL_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
   <compset>
-    <alias>N7vlEsmGhgGaxg</alias>
+    <alias>NScen7vlEsmGhgGaxg</alias>
     <lname>SCEN7VL_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP_BGC%BPRP</lname>
     <science_support grid="ne16pg3_tn14_ais8gris4"/>
     <science_support grid="ne30pg3_tn14_ais8gris4"/>
