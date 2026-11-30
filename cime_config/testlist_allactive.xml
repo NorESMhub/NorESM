@@ -145,25 +145,90 @@
     </options>
   </test>
 
-  <test name="SMS_D_Ld1" grid="ne16pg3_tn14_ais8gris4" compset="N7hGhgGaxg" testmods="allactive/defaultio">
+  <!-- scenario compsets -->
+  <test name="SMS_Ld1" grid="ne16pg3_tn14_ais8gris4" compset="NScen7hGhgGaxg" testmods="allactive/defaultio">
     <machines>
       <machine name="betzy" compiler="intel" category="prealpha_noresm"/>
       <machine name="olivia" compiler="intel" category="prealpha_noresm"/>
+      <machine name="betzy" compiler="intel" category="scenarios"/>
+      <machine name="olivia" compiler="intel" category="scenarios"/>
+    </machines>
+    <options>
+      <option name="wallclock"> 00:30:00 </option>
+    </options>
+  </test>
+  <test name="SMS_Ld1" grid="ne16pg3_tn14_ais8gris4" compset="NScen7hEsmGhgGaxg" testmods="allactive/defaultio">
+    <machines>
+      <machine name="betzy" compiler="intel" category="prealpha_noresm"/>
+      <machine name="olivia" compiler="intel" category="prealpha_noresm"/>
+      <machine name="betzy" compiler="intel" category="scenarios"/>
+      <machine name="olivia" compiler="intel" category="scenarios"/>
     </machines>
     <options>
       <option name="wallclock"> 00:30:00 </option>
     </options>
   </test>
 
-  <test name="SMS_D_Ld1" grid="ne16pg3_tn14_ais8gris4" compset="N7hEsmGhgGaxg" testmods="allactive/defaultio">
+  <test name="SMS_D_Ld1" grid="ne16pg3_tn14_ais8gris4" compset="NScen7hlGhgGaxg" testmods="allactive/defaultio">
     <machines>
-      <machine name="betzy" compiler="intel" category="prealpha_noresm"/>
-      <machine name="olivia" compiler="intel" category="prealpha_noresm"/>
+      <machine name="betzy" compiler="intel" category="scenarios"/>
+      <machine name="olivia" compiler="gnu" category="scenarios"/>
     </machines>
     <options>
-      <option name="wallclock"> 00:30:00 </option>
+      <option name="wallclock"> 00:50:00 </option>
     </options>
   </test>
+
+  <test name="SMS_D_Ld1" grid="ne16pg3_tn14_ais8gris4" compset="NScen7hlEsmGhgGaxg" testmods="allactive/defaultio">
+    <machines>
+      <machine name="betzy" compiler="intel" category="scenarios"/>
+      <machine name="olivia" compiler="gnu" category="scenarios"/>
+    </machines>
+    <options>
+      <option name="wallclock"> 00:50:00 </option>
+    </options>
+  </test>
+
+
+  <test name="ERS" grid="ne16pg3_tn14_ais8gris4" compset="NScen7mGhgGaxg" testmods="allactive/defaultio">
+    <machines>
+      <machine name="betzy" compiler="intel" category="scenarios"/>
+      <machine name="olivia" compiler="intel" category="scenarios"/>
+    </machines>
+    <options>
+      <option name="wallclock"> 00:50:00 </option>
+    </options>
+  </test>
+  <test name="ERS" grid="ne16pg3_tn14_ais8gris4" compset="NScen7mEsmGhgGaxg" testmods="allactive/defaultio">
+    <machines>
+      <machine name="betzy" compiler="intel" category="scenarios"/>
+      <machine name="olivia" compiler="intel" category="scenarios"/>
+    </machines>
+    <options>
+      <option name="wallclock"> 00:50:00 </option>
+    </options>
+  </test>
+
+  <test name="SMS_Ld3" grid="ne16pg3_tn14_ais8gris4" compset="NScen7vlEsmGhgGaxg" testmods="allactive/defaultio">
+    <machines>
+      <machine name="betzy" compiler="intel" category="scenarios"/>
+      <machine name="olivia" compiler="intel" category="scenarios"/>
+    </machines>
+    <options>
+      <option name="wallclock"> 00:50:00 </option>
+    </options>
+  </test>
+  <test name="SMS_Ld3" grid="ne16pg3_tn14_ais8gris4" compset="NScen7vlGhgGaxg" testmods="allactive/defaultio">
+    <machines>
+      <machine name="betzy" compiler="intel" category="scenarios"/>
+      <machine name="olivia" compiler="intel" category="scenarios"/>
+    </machines>
+    <options>
+      <option name="wallclock"> 00:50:00 </option>
+    </options>
+  </test>
+
+
 
   <!-- ================================= -->
   <!-- Oslo Aero (non-GHG) compset tests -->
