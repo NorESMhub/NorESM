@@ -9,11 +9,13 @@ Details:
 cam:
  - noresm3_0_058_cam6_4_121: Update use case files for consistency
  - noresm3_0_059_cam6_4_121: Add CAM use-cases for ScenarioMIP compsets
+ccs_config_noresm:
+ - ccs_config_noresm0.0.84: Fix typo in walltimedef
 
 Component tags used in this tag:
 
  - parallelio : NCAR/ParallelIO             : pio2_6_2
- - ccs_config : NorESMhub/ccs_config_noresm : ccs_config_noresm0.0.82
+ - ccs_config : NorESMhub/ccs_config_noresm : ccs_config_noresm0.0.84
  - cime       : NorESMhub/cime              : cime6.7.6_noresm_v1
  - share      : NorESMHub/NorESM_share      : share1.1.21_noresm_v0
  - blom       : NorESMhub/BLOM              : v1.14.15
