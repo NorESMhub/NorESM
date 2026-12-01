@@ -171,8 +171,8 @@
 
   <test name="SMS_D_Ld1" grid="ne16pg3_tn14_ais8gris4" compset="NScen7hlGhgGaxg" testmods="allactive/defaultio">
     <machines>
-      <machine name="betzy" compiler="intel" category="scenarios"/>
-      <machine name="olivia" compiler="gnu" category="scenarios"/>
+      <machine name="betzy" compiler="gnu" category="scenarios"/>
+      <machine name="olivia" compiler="intel" category="scenarios"/>
     </machines>
     <options>
       <option name="wallclock"> 00:50:00 </option>
@@ -182,7 +182,7 @@
   <test name="SMS_D_Ld1" grid="ne16pg3_tn14_ais8gris4" compset="NScen7hlEsmGhgGaxg" testmods="allactive/defaultio">
     <machines>
       <machine name="betzy" compiler="intel" category="scenarios"/>
-      <machine name="olivia" compiler="gnu" category="scenarios"/>
+      <machine name="olivia" compiler="intel" category="scenarios"/>
     </machines>
     <options>
       <option name="wallclock"> 00:50:00 </option>
