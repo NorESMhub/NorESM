@@ -59,7 +59,7 @@ Summary of pre-tag testing on Betzy:
 
 Summary of pre-tag testing on Olivia:
   - prealpha_noresm :
-  - aux_blom_noresm :
+  - aux_blom_noresm : PASS ; NLFAIL due to new namelist option N2O_SCENARIO
   - aux_cam_noresm  :
   - aux_cism_noresm :
   - aux_clm_noresm  :
