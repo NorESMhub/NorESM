@@ -1,8 +1,8 @@
 ===============================================================
 
 Tag name: noresm3_0_beta32
-Date:
-One-line Summary:
+Date: 02.12.2026
+One-line Summary: Scenario compsets and infrastructure updates
 
 Details:
 
@@ -47,23 +47,34 @@ Bugs fixed:
 
 Describe any changes made to scripts/build system:
 
+ - Scenario compsets start as hybrid runs. If you need to 
+    change the refcase/refdir (for f.e. another variant_label)
+    You need to provide an absolute path for RUN_REFDIR and correct
+    RUN_REFCASE before ./preview_namelists or case.build  is run.
+    Otherwise. If GET_REFCASE=TRUE, the model will try to download 
+    the RUN_REFCASE based on the relative path in DIN_LOC_ROOT
+    On olivia, the case is DOWNLOADED, not cached.
+ -  If you want to continue a run without a fix for patch termination
+    in fates you should specify use_fates_ptfix=.false. in your user_nl_clm
+    However, there is no guarantee that a scenario run will not crash in that case.
+
 Describe any substantial timing or memory changes:
 
-Code merged by:
+Code merged by: @mvdebolskiy
 
-Code reviewed by:
+Code reviewed by: 
 
 Summary of pre-tag testing on Betzy:
-  - prealpha_noresm :
-  - scenarios       :
+  - prealpha_noresm : PASS (DIFFs for NHist, NLCOMP fails for BLOM)
+  - scenarios       : PASS (Baselines created)
   - aux_blom_noresm :
   - aux_cam_noresm  :
   - aux_clm_noresm  :
   - aux_cism_noresm :
 
 Summary of pre-tag testing on Olivia:
-  - prealpha_noresm :
-  - scenarios       :
+  - prealpha_noresm : PASS (DIFFs for NHist, NLCOMP fails for BLOM)
+  - scenarios       : PASS (baselines created)
   - aux_blom_noresm : PASS ; NLFAIL due to new namelist option N2O_SCENARIO
   - aux_cam_noresm  :
   - aux_cism_noresm :
