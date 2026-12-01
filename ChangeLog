@@ -13,9 +13,11 @@ ccs_config_noresm:
  - ccs_config_noresm0.0.84: Fix typo in walltimedef
 cime:
  - cime6.7.6_noresm_v2: update to download refcase directory correctly
-                        from ns16001k server
+        from ns16001k server
+ - cime6.7.6.noresm_v3: fix for COSP
+
 cmeps:
- - cmeps1.1.76_noresm_v3: add descriptions to scenario forcings in 
+ - cmeps1.1.76_noresm_v3: add descriptions to scenario forcings in
                           long compset names
 
 
@@ -77,7 +79,7 @@ Component tags used in this tag:
 
  - parallelio : NCAR/ParallelIO             : pio2_6_2
  - ccs_config : NorESMhub/ccs_config_noresm : ccs_config_noresm0.0.83
- - cime       : NorESMhub/cime              : cime6.7.6_noresm_v1
+ - cime       : NorESMhub/cime              : cime6.7.6_noresm_v3
  - share      : NorESMHub/NorESM_share      : share1.1.21_noresm_v0
  - blom       : NorESMhub/BLOM              : v1.14.15
  - cam        : NorESMhub/CAM               : noresm3_0_057_cam6_4_121

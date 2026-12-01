@@ -52,7 +52,7 @@ fxDONOTUSEurl = https://github.com/NorESMhub/ccs_config_noresm.git
 [submodule "cime"]
 path = cime
 url = https://github.com/NorESMhub/cime.git
-fxtag = cime6.7.6_noresm_v2
+fxtag = cime6.7.6_noresm_v3
 fxrequired = ToplevelRequired
 fxDONOTUSEurl = https://github.com/NorESMhub/cime.git
 
