@@ -206,7 +206,9 @@
   </compset>
 
   <!-- ScenarioMIP-->
-
+  <!-- scientifically supported compsets should be valid for period 2022-2500 -->
+  <!-- Compsets without science support do not have all necessary datasets-->
+  <!-- Those missing extensions have a comment about it-->
   <compset>
     <alias>NScen7hGhgGaxg</alias>
     <lname>SCEN7H_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
@@ -236,27 +238,21 @@
   <compset>
     <alias>NScen7lGhgGaxg</alias>
     <lname>SCEN7L_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
-    <science_support grid="ne16pg3_tn14_ais8gris4"/>
-    <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
   <compset>
     <alias>NScen7lEsmGhgGaxg</alias>
     <lname>SCEN7L_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP_BGC%BPRP</lname>
-    <science_support grid="ne16pg3_tn14_ais8gris4"/>
-    <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
 
   <compset>
     <alias>NScen7lnGhgGaxg</alias>
+    <!-- No extension datasets yet valid until 2100-->
     <lname>SCEN7LN_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
-    <science_support grid="ne16pg3_tn14_ais8gris4"/>
-    <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
   <compset>
     <alias>NScen7lnEsmGhgGaxg</alias>
+    <!-- No extension datasets yet valid until 2100-->
     <lname>SCEN7LN_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP_BGC%BPRP</lname>
-    <science_support grid="ne16pg3_tn14_ais8gris4"/>
-    <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
 
   <compset>
@@ -273,16 +269,14 @@
   </compset>
 
   <compset>
+    <!-- No extension datasets yet valid until 2100-->
     <alias>NScen7mlGhgGaxg</alias>
     <lname>SCEN7ML_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP</lname>
-    <science_support grid="ne16pg3_tn14_ais8gris4"/>
-    <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
   <compset>
+    <!-- No extension datasets yet valid until 2100-->
     <alias>NScen7mlEsmGhgGaxg</alias>
     <lname>SCEN7ML_CAM70%LT%NORESM%GHGCAMoslo_CLM60%FATES-NCFB%NORESM_CICE_BLOM%HYB%ECO_MOSART_CISM2%AIS-NOEVOLVE%GRIS-EVOLVE_SWAV_SESP_BGC%BPRP</lname>
-    <science_support grid="ne16pg3_tn14_ais8gris4"/>
-    <science_support grid="ne30pg3_tn14_ais8gris4"/>
   </compset>
 
   <compset>
