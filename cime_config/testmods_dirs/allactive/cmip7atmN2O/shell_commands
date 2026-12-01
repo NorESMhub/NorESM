@@ -1,0 +1,4 @@
+# For CMIP7 fast track, HAMOCC enables N2O atmospheric depostion from
+# dataset defined in 'hamocc/mo_get_n2o_hist'.
+# This option is not enabled by default.
+./xmlchange HAMOCC_N2O_HIST=TRUE
