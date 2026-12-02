@@ -62,7 +62,7 @@ Describe any substantial timing or memory changes:
 
 Code merged by: @mvdebolskiy
 
-Code reviewed by: 
+Code reviewed by: @gold2718 @matsbn
 
 Summary of pre-tag testing on Betzy:
   - prealpha_noresm : PASS (DIFFs for NHist, NLCOMP fails for BLOM)
