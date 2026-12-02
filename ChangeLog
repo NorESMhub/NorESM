@@ -1,5 +1,92 @@
 ===============================================================
 
+Tag name: noresm3_0_beta32
+Date: 02.12.2026
+One-line Summary: Scenario compsets and infrastructure updates
+
+Details:
+
+cam:
+ - noresm3_0_058_cam6_4_121: Update use case files for consistency
+ - noresm3_0_059_cam6_4_121: Add CAM use-cases for ScenarioMIP compsets
+ccs_config_noresm:
+ - ccs_config_noresm0.0.84: Fix typo in walltimedef
+cime:
+ - cime6.7.6_noresm_v2: update to download refcase directory correctly
+        from ns16001k server
+ - cime6.7.6.noresm_v3: fix for COSP
+cmeps:
+ - cmeps1.1.76_noresm_v3: add descriptions to scenario forcings in
+                          long compset names
+blom:
+ - v1.14.16: Enable atm. N2O for scenarios if running with
+             HAMOCC_N2O_HIST=TRUE
+clm:
+ - noresm3_0_rel_beta32: Added scenario datasets. use_fate_ptfix is true
+                         by default for all transient runs.
+
+Component tags used in this tag:
+
+ - parallelio : NCAR/ParallelIO             : pio2_6_2
+ - ccs_config : NorESMhub/ccs_config_noresm : ccs_config_noresm0.0.84
+ - cime       : NorESMhub/cime              : cime6.7.6_noresm_v3
+ - share      : NorESMHub/NorESM_share      : share1.1.21_noresm_v0
+ - blom       : NorESMhub/BLOM              : v1.14.16
+ - cam        : NorESMhub/CAM               : noresm3_0_059_cam6_4_121
+ - cdeps      : NorESMhub/CDEPS             : cdeps1.0.94_noresm_v4
+ - cice6      : NorESMhub/NorESM_CICE       : cesm3_cice6_6_3_11_noresm_v7
+ - cism       : NorESMhub/CISM-wrapper      : cismwrap_3_00_002_noresm_v0
+ - clm        : NorESMhub/CTSM              : noresm3_0_rel_beta32
+    - fates   : NorESMhub/fates             : noresm3_0_rel_beta30
+ - cmeps      : NorESMhub/CMEPS             : cmeps1.1.76_noresm_v3
+ - mosart     : NorESMhub/MOSART            : mosart1.1.12_noresm_v4
+ - ww3        : NorESMhub/WW3_interface     : main_0.1.0_noresm_v0
+ - pycect     : NCAR/PyCECT                 : 3.2.2
+
+Bugs fixed:
+
+Describe any changes made to scripts/build system:
+
+ - Scenario compsets start as hybrid runs. If you need to 
+    change the refcase/refdir (for f.e. another variant_label)
+    You need to provide an absolute path for RUN_REFDIR and correct
+    RUN_REFCASE before ./preview_namelists or case.build  is run.
+    Otherwise. If GET_REFCASE=TRUE, the model will try to download 
+    the RUN_REFCASE based on the relative path in DIN_LOC_ROOT
+    On olivia, the case is DOWNLOADED, not cached.
+ -  If you want to continue a run without a fix for patch termination
+    in fates you should specify use_fates_ptfix=.false. in your user_nl_clm
+    However, there is no guarantee that a scenario run will not crash in that case.
+
+Describe any substantial timing or memory changes:
+
+Code merged by: @mvdebolskiy
+
+Code reviewed by: @gold2718 @matsbn
+
+Summary of pre-tag testing on Betzy:
+  - prealpha_noresm : PASS (DIFFs for NHist, NLCOMP fails for BLOM)
+  - scenarios       : PASS (Baselines created)
+  - aux_blom_noresm :
+  - aux_cam_noresm  :
+  - aux_clm_noresm  :
+  - aux_cism_noresm :
+
+Summary of pre-tag testing on Olivia:
+  - prealpha_noresm : PASS (DIFFs for NHist, NLCOMP fails for BLOM)
+  - scenarios       : PASS (baselines created)
+  - aux_blom_noresm : PASS ; NLFAIL due to new namelist option N2O_SCENARIO
+  - aux_cam_noresm  :
+  - aux_cism_noresm :
+  - aux_clm_noresm  :
+
+Summarize any change to answers:
+
+NHist cases will have differences if use_fates_ptfix=.false. is not specified.
+All scenarios have this as true by default too.
+
+===============================================================
+
 Tag name: noresm3_0_beta31a
 Date: 27.11.2026
 One-line Summary: hotfix for dout_s_root
@@ -12,7 +99,7 @@ Component tags used in this tag:
 
  - parallelio : NCAR/ParallelIO             : pio2_6_2
  - ccs_config : NorESMhub/ccs_config_noresm : ccs_config_noresm0.0.83
- - cime       : NorESMhub/cime              : cime6.7.6_noresm_v1
+ - cime       : NorESMhub/cime              : cime6.7.6_noresm_v3
  - share      : NorESMHub/NorESM_share      : share1.1.21_noresm_v0
  - blom       : NorESMhub/BLOM              : v1.14.15
  - cam        : NorESMhub/CAM               : noresm3_0_057_cam6_4_121
@@ -91,7 +178,7 @@ Describe any substantial timing or memory changes: NA
 
 Code merged by: @TomasTorsvik
 
-Code reviewed by: @matsbn, @gold2718 
+Code reviewed by: @matsbn, @gold2718
 
 Summary of pre-tag testing on Betzy:
   - prealpha_noresm :
