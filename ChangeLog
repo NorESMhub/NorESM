@@ -6,10 +6,14 @@ One-line Summary:
 
 Details:
 
+ccs_config:
+  - ccs_config_noresm0.0.85: exclude "bld" and "run" folders when
+                             archiving a case
+
 Component tags used in this tag:
 
  - parallelio : NCAR/ParallelIO             : pio2_6_2
- - ccs_config : NorESMhub/ccs_config_noresm : ccs_config_noresm0.0.84
+ - ccs_config : NorESMhub/ccs_config_noresm : ccs_config_noresm0.0.85
  - cime       : NorESMhub/cime              : cime6.7.6_noresm_v3
  - share      : NorESMHub/NorESM_share      : share1.1.21_noresm_v0
  - blom       : NorESMhub/BLOM              : v1.14.16
