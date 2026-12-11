@@ -11,8 +11,10 @@ Details:
    - ccs_config_noresm0.0.86: dout_s_root on olivia is back to /cluster/work/projects/nnXXXXk/$USER/archive/$CASE
  - clm:
    - noresm3_0_rel_beta33: update fates and add daily tskin to cmip7 output
-   - fates: 
+   - fates:
      - noresm3_0_rel_beta33: bugfixes for diagnostics.
+cam:
+  - noresm3_0_060_cam6_4_121: Add DMS forcing to AMIP use cases
 
 Component tags used in this tag:
 
@@ -21,7 +23,7 @@ Component tags used in this tag:
  - cime       : NorESMhub/cime              : cime6.7.6_noresm_v3
  - share      : NorESMHub/NorESM_share      : share1.1.21_noresm_v0
  - blom       : NorESMhub/BLOM              : v1.14.16
- - cam        : NorESMhub/CAM               : noresm3_0_059_cam6_4_121
+ - cam        : NorESMhub/CAM               : noresm3_0_060_cam6_4_121
  - cdeps      : NorESMhub/CDEPS             : cdeps1.0.94_noresm_v4
  - cice6      : NorESMhub/NorESM_CICE       : cesm3_cice6_6_3_11_noresm_v7
  - cism       : NorESMhub/CISM-wrapper      : cismwrap_3_00_002_noresm_v0
