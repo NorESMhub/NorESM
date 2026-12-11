@@ -1,27 +1,62 @@
 Directories here can be included in a case via the --user-mods-dirs
 argument to create_newcase, or via the CPL_USER_MODS XML variable.
 
-These directories provide output support for CMIP7
+Example:
+  ./create_newcase --case mycase --compset <compset> --res <res> \
+      --user-mods-dirs cmip7_historybase
+
+CMIP7 output usermods (cmip7_history*)
+======================================
+Each cmip7_history* directory contains only an include_user_mods file that
+chains component-level usermods:
+
+  CAM:  components/cam/cime_config/usermods_dirs/CMIP7_History*
+  CLM:  components/clm/cime_config/usermods_dirs/clm/noresm/cmip7_deck
+        (base and aerocom sets) or .../cmip7_hf (high-frequency sets)
+  CICE: components/cice/cime_config/usermods_dirs/cmip7
+
+Note: BLOM (ocean/HAMOCC) is NOT included in these sets, as it only use
+default output for cmip7_history*. See reduced_out_devsim
+below, and the BLOM_OUTPUT_SIZE / HAMOCC_OUTPUT_SIZE XML variables.
+
+Naming key (used in directory names):
+  base      Baseline output (CAM: monthly + daily)
+  hf        Baseline plus high-frequency output (CAM: adds 6-hourly)
+  aerocom   Baseline plus AeroCom output
+  ESM       Emissions-driven runs (default is concentration-driven)
+  Ghg       GHG chemistry (default is trop_mam_oslo chemistry)
+
 - Baseline output usermods for longer runs:
-  - cmip7_historybase:       For concentration driven runs
-  - cmip7_historybaseESM:    For emissions driven runs
-  - cmip7_historybaseGhg:    For concentration driven runs using GHG chemistry
-  - cmip7_historybaseGhgESM: For emissions driven runs using GHG chemistry
+  - cmip7_historybase:           concentration driven
+  - cmip7_historybaseESM:        emissions driven
+  - cmip7_historybaseGhg:        concentration driven, GHG chemistry
+  - cmip7_historybaseGhgESM:     emissions driven, GHG chemistry
 
-- Baseline plus High frequency output usermods
-  - cmip7_historyhf:         For concentration driven runs
-  - cmip7_historyhfESM:      For emissions driven runs
-  - cmip7_historyhfGhg:      For concentration driven runs using GHG chemistry
-  - cmip7_historyhfGhgESM:   For emissions driven runs using GHG chemistry
+- Baseline plus High frequency output usermods:
+  - cmip7_historyhf:             concentration driven
+  - cmip7_historyhfESM:          emissions driven
+  - cmip7_historyhfGhg:          concentration driven, GHG chemistry
+  - cmip7_historyhfGhgESM:       emissions driven, GHG chemistry
 
-- Baseline plus Aerocom output usermods
-  - cmip7_aerocom:           For concentration driven runs
-  - cmip7_aerocomESM:        For emissions driven runs
-  - cmip7_aerocomGhg:        For concentration driven runs using GHG chemistry
-  - cmip7_aerocomGhgESM:     For emissions driven runs using GHG chemistry
+- Baseline plus AeroCom output usermods:
+  - cmip7_historyaerocom:        concentration driven
+  - cmip7_historyaerocomESM:     emissions driven
+  - cmip7_historyaerocomGhg:     concentration driven, GHG chemistry
+  - cmip7_historyaerocomGhgESM:  emissions driven, GHG chemistry
 
-- Baseline plus High Frequency plus Aerocom output usermods
-  - cmip7_aerocomhf:         For concentration driven runs
-  - cmip7_aerocomhfESM:      For emissions driven runs
-  - cmip7_aerocomhfGhg:      For concentration driven runs using GHG chemistry
-  - cmip7_aerocomhfGhgESM:   For emissions driven runs using GHG chemistry
+- Baseline plus High frequency plus AeroCom output usermods:
+  - cmip7_historyhfaerocom:        concentration driven
+  - cmip7_historyhfaerocomESM:     emissions driven
+  - cmip7_historyhfaerocomGhg:     concentration driven, GHG chemistry
+  - cmip7_historyhfaerocomGhgESM:  emissions driven, GHG chemistry
+
+
+Other usermods
+==============
+- reduced_out_devsim:  Reduced output volume for development/spinup
+                       simulations.  Includes CLM clm/noresm/reduced_output_fates
+                       and BLOM reduced_out_devsim (which sets
+                       BLOM_OUTPUT_SIZE=spinup and HAMOCC_OUTPUT_SIZE=spinup).
+- wav_ice_coupling:    Enables wave-ice coupling (CICE floe size distribution
+                       settings in user_nl_cice, wav_coupling_to_cice=.true.
+                       in user_nl_cpl).
