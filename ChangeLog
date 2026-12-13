@@ -55,7 +55,7 @@ Summary of pre-tag testing on Betzy:
   - aux_cism_noresm :
 
 Summary of pre-tag testing on Olivia:
-  - prealpha_noresm :
+  - prealpha_noresm : PASS (diffs in clm.h0a)
   - scenarios       :
   - aux_blom_noresm :
   - aux_cam_noresm  :
