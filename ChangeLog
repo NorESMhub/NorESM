@@ -1,8 +1,62 @@
 ===============================================================
 
+Tag name: noresm3_0_beta34
+Date:
+One-line Summary:
+
+Details:
+
+Component tags used in this tag:
+
+ - parallelio : NCAR/ParallelIO             : pio2_6_2
+ - ccs_config : NorESMhub/ccs_config_noresm : ccs_config_noresm0.0.86
+ - cime       : NorESMhub/cime              : cime6.7.6_noresm_v3
+ - share      : NorESMHub/NorESM_share      : share1.1.21_noresm_v0
+ - blom       : NorESMhub/BLOM              : v1.14.16
+ - cam        : NorESMhub/CAM               : noresm3_0_061_cam6_4_121
+ - cdeps      : NorESMhub/CDEPS             : cdeps1.0.94_noresm_v4
+ - cice6      : NorESMhub/NorESM_CICE       : cesm3_cice6_6_3_11_noresm_v7
+ - cism       : NorESMhub/CISM-wrapper      : cismwrap_3_00_002_noresm_v0
+ - clm        : NorESMhub/CTSM              : noresm3_0_rel_beta33
+    - fates   : NorESMhub/fates             : noresm3_0_rel_beta33
+ - cmeps      : NorESMhub/CMEPS             : cmeps1.1.76_noresm_v3
+ - mosart     : NorESMhub/MOSART            : mosart1.1.12_noresm_v4
+ - ww3        : NorESMhub/WW3_interface     : main_0.1.0_noresm_v0
+ - pycect     : NCAR/PyCECT                 : 3.2.2
+
+Bugs fixed:
+
+Describe any changes made to scripts/build system:
+
+Describe any substantial timing or memory changes:
+
+Code merged by:
+
+Code reviewed by:
+
+Summary of pre-tag testing on Betzy:
+  - prealpha_noresm :
+  - scenarios       :
+  - aux_blom_noresm :
+  - aux_cam_noresm  :
+  - aux_clm_noresm  :
+  - aux_cism_noresm :
+
+Summary of pre-tag testing on Olivia:
+  - prealpha_noresm :
+  - scenarios       :
+  - aux_blom_noresm :
+  - aux_cam_noresm  :
+  - aux_cism_noresm :
+  - aux_clm_noresm  :
+
+Summarize any change to answers:
+
+===============================================================
+
 Tag name: noresm3_0_beta33
 Date: 14.12.2026
-One-line Summary:
+One-line Summary: Updates to scenario compsets, fixes for clm diagnostics
 
 Details:
 
@@ -42,9 +96,9 @@ Describe any changes made to scripts/build system:
 
 Describe any substantial timing or memory changes:
 
-Code merged by:
+Code merged by: @TomasTorsvik
 
-Code reviewed by:
+Code reviewed by: @mvdebolskiy @gold2718
 
 Summary of pre-tag testing on Betzy:
   - prealpha_noresm :
